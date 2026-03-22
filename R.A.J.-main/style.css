@@ -1,0 +1,137 @@
+*{ 
+    margin: 0%; 
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, 'Segoe UI', Arial, sans-serif;
+}
+
+.navbar{
+    background-color: #173832;
+    display: flex;
+    position: fixed;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15%;
+    box-shadow: 1px 4px 16px 1px rgba(0,0,0,0.75);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.title{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #cec9ba;
+    font-size: 1rem;
+    transition: color 0.3s ease-in, text-shadow 0.35s ease-in;
+}
+
+.nav-links a:hover{
+    color: #f59b47;
+    text-shadow: 4px 1px 4px rgba(0,0,0,0.6);
+}
+
+.logo-brand{
+    width: 4rem;
+}
+
+.GIF{
+    width: 100%;
+}
+
+.villain{
+    padding-top: 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('image/villain.gif');
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.villain-content h1{
+    font-size: 70px;
+    color: #cec9ba;
+    font-family:  'Inter', system-ui, 'Segoe UI', Arial, sans-serif;
+}
+
+.villain-content p{
+    color: #cec9ba;
+}
+
+.picks{
+    background-color: #cec9ba;
+    padding: 40px 15% 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.picks h1{
+    color: #173832;
+    font-size: 2.2rem;
+}
+
+.btn-pick{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 10px 12px;
+    border-radius: 35px;
+    border: 1px solid;
+    border-color: #173832;
+    background-color: #173832;
+    color: #cec9ba;
+    transition: background-color 0.3s ease-in, color 0.3s ease-in;
+}
+
+.btn-pick:hover{
+    background-color: #cec9ba;
+    color: #173832;
+}
+
+.popular{
+    display: flex;
+    justify-content: space-between;
+    background-color: #cec9ba;
+    padding: 0px 15%;
+}
+
+.hot-articles{
+    padding-bottom: 60px;
+}
+
+.hot-img{
+    height: 300px;
+    border-radius: 10px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hot-img:hover{
+    transform: translateY(-7px);
+    border-radius: 10px;
+    box-shadow: -6px 11px 28px 2px rgba(0,0,0,0.75);
+}
+
+.footer{
+    background-color: #173832;
+    color: #ffffff;
+    box-shadow: -2px 0px 11px 1px rgba(255,255,255,0.75);
+    text-align: center;
+    padding: 20px 5%;
+}
